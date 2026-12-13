@@ -1,25 +1,24 @@
 # The Event Syndicate
 
-**Premium editorial landing-page concept for curated events and brand experiences.**
+A premium editorial landing-page concept for curated events, brand launches, and private experiences.
 
-The Event Syndicate explores how a small static website can create a strong identity for weddings, brand launches and private events. The design uses typography, spacing and a focused call to action rather than a heavy framework.
+## Case study
 
-## Experience goals
+**Problem:** An event brand needs to communicate its identity quickly and make the enquiry path obvious across mobile and desktop.
 
-- Make the brand statement immediate.
-- Keep the page visually premium on mobile and desktop.
-- Give visitors a clear enquiry action.
-- Keep the code easy to customize for a real event business.
+**Approach:** The page uses typography, spacing, dark-and-gold contrast, category labels, and a focused interaction instead of a heavy framework or build pipeline.
 
-## Features
+**Result:** The repository demonstrates visual hierarchy, responsive composition, and lightweight product thinking in a static implementation that is easy to customize.
+
+## What is implemented
 
 - Responsive hero composition.
-- Event category labels.
+- Event category labels and editorial content structure.
 - Premium dark-and-gold visual system.
 - Lightweight enquiry interaction.
-- No build step required.
+- No-build static setup.
 
-## Quick start
+## Run it
 
 Open `index.html` directly, or serve it with:
 
@@ -27,18 +26,20 @@ Open `index.html` directly, or serve it with:
 python3 -m http.server 8000
 ```
 
-## Roadmap
+## Engineering decisions
 
-- Add real enquiry form delivery.
-- Add event case studies and gallery sections.
-- Add CMS-backed content editing.
-- Add analytics with consent-aware tracking.
-- Add performance and accessibility checks.
+- **Content before decoration:** the brand statement and enquiry action remain clear.
+- **Small surface area:** static HTML, CSS, and JavaScript keep the concept easy to adapt.
+- **Responsive by default:** layout choices support a narrow screen as well as desktop.
 
-## Tech stack
+## Limitations and next steps
+
+The enquiry interaction is only a demo. Next steps include real form delivery, case-study content, a gallery, consent-aware analytics, CMS-backed editing, and accessibility/performance checks.
+
+## Stack
 
 HTML5 · CSS3 · Vanilla JavaScript · responsive web design
 
 ## Author
 
-Built by **Tallal Kiani**.
+Built by **Kiani Tallal**.
